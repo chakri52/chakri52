@@ -1,6 +1,6 @@
-# chakri52
+# My Profile
 
-Open source maintainer building privacy-first developer tools for AI coding agents, context engineering and LLM observability. Based in Birmingham, UK.
+chakri52 is an open source maintainer building privacy-first developer tools for AI coding agents, context engineering and LLM observability. Based in Birmingham, UK.
 
 I focus on local-first tooling that makes AI agent behaviour inspectable without sending private code, prompts or transcripts to another service.
 
